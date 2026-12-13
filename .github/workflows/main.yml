@@ -1,0 +1,1 @@
+ffmpeg -i input.avi -c:v libx264 -vf "format=yuv420p" -crf 17 -preset medium -c:a aac -b:a 192k output.mp4
